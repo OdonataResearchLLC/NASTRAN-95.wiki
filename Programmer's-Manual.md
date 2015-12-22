@@ -38,3 +38,19 @@ The File Control Block (FCB) is used by the NASTRAN program code in the `mds` di
   <tr><td>16</td><td>Total Number of Strings in this Matrix</td><td></td></tr>
   <tr><td>17</td><td>Total Number of Terms in this Matrix</td><td></td></tr>
 </table>
+
+## MSGX Common Block
+The `MSGX` common block in the `mis` directory causes a segmentation fault trying to implicitly convert integer to character data in `SUBROUTINE MESAGE`.
+```Fortran
+      COMMON /MSGX  / N,M,MSG(4,1)
+```
+<table>
+  <caption>MSGX Common Block</caption>
+  <tr><th>Variable</th><th>Implicit Type</th><th>Data Type</th></tr>
+  <tr><td>N</td><td>Integer</td><td>Integer</td></tr>
+  <tr><td>M</td><td>Integer</td><td>Integer</td></tr>
+  <tr><td>MSG(1,1)</td><td>Integer</td><td>Integer</td></tr>
+  <tr><td>MSG(2,1)</td><td>Integer</td><td>Integer</td></tr>
+  <tr><td>MSG(3,1)</td><td>Integer</td><td>Character*4</td></tr>
+  <tr><td>MSG(4,1)</td><td>Integer</td><td>Character*4</td></tr>
+</table>
