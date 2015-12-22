@@ -13,7 +13,7 @@ The Programmer's Manual is currently a place to document the existing code base 
 * Need to simplify memory management and replace custom management routines with standard Fortran 95 methods.
 
 ## File Control Block (FCB)
-The File Control Block (FCB) is used by the NASTRAN program code in the `mis` directory. The main issue with the `FCB` array is that it is an integer array, but elements 13 and 14 are used to store character data. The format of the `FCB` was taken from the file `mis/gnfiat.f`.
+The File Control Block (FCB) is used by the NASTRAN program code in the `mds` directory. The main issue with the `FCB` array is that it is an integer array, but elements 13 and 14 are used to store character data. The format of the `FCB` was taken from the file `mis/gnfiat.f`.
 ```Fortran
         INTEGER  FCB
         COMMON / FCB  / FCB(17,MAXFCB)
