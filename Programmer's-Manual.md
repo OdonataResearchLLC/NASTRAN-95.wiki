@@ -3,8 +3,8 @@ The Programmer's Manual is currently a place to document the existing code base 
 ## Plan of Attack
 1. Make the minimum updates necessary to run all of the demonstration input.
 2. Modernize the program level code in the `mds` directory. Treat the code in `mis` that compiles to `libnastran.a` as fixed to the greatest extent possible. There will be modifications from the `mds` level, for example data structures, that will drive changes in the `mis` code. But, the intent is not to initiate any modernization at the `mis` level.
-3. Modernize the organization and data structures in the `mis` code to use modern data structures, facilitate extensions, and use 3rd party libraries (i.e. linear algebra, OpenMP, OpenCL).
-4. Improve and extend
+3. Once the program level code is modernized, modernize the organization and data structures in the `mis` code to use modern data structures, facilitate extensions, and use 3rd party libraries (i.e. linear algebra, OpenMP, OpenCL).
+4. Extend and Improve
 
 ## Observations
 * Hollerith constants are used extensively throughout the code base and need to be replaced with characters.
