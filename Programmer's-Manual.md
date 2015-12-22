@@ -46,11 +46,11 @@ The `MSGX` common block in the `mis` directory causes a segmentation fault tryin
 ```
 <table>
   <caption>MSGX Common Block</caption>
-  <tr><th>Variable</th><th>Implicit Type</th><th>Data Type</th></tr>
-  <tr><td>N</td><td>Integer</td><td>Integer</td></tr>
-  <tr><td>M</td><td>Integer</td><td>Integer</td></tr>
-  <tr><td>MSG(1,1)</td><td>Integer</td><td>Integer</td></tr>
-  <tr><td>MSG(2,1)</td><td>Integer</td><td>Integer</td></tr>
-  <tr><td>MSG(3,1)</td><td>Integer</td><td>Character*4</td></tr>
-  <tr><td>MSG(4,1)</td><td>Integer</td><td>Character*4</td></tr>
+  <tr><th>Variable</th><th>Implicit Type</th><th>Data Type</th><th>Description</th></tr>
+  <tr><td>N</td><td>Integer</td><td>Integer</td><td>Current number of messages stored</td></tr>
+  <tr><td>M</td><td>Integer</td><td>Integer</td><td>Maximum number possible</td></tr>
+  <tr><td>MSG(1,I)</td><td>Integer</td><td>Integer</td><td>Number</td></tr>
+  <tr><td>MSG(2,I)</td><td>Integer</td><td>Integer</td><td>Parameter</td></tr>
+  <tr><td>MSG(3,I)</td><td>Integer</td><td>Character*4</td><td>Name(1:4)</td></tr>
+  <tr><td>MSG(4,I)</td><td>Integer</td><td>Character*4</td><td>Name(5:8)</td></tr>
 </table>
