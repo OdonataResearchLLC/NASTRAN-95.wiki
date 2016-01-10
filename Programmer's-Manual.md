@@ -12,6 +12,10 @@ The Programmer's Manual is currently a place to document the existing code base 
 * Machine specific code needs to be replaced with platform independent code.
 * Need to simplify memory management and replace custom management routines with standard Fortran 95 methods.
 
+## Block Data
+
+The legacy link instructions pull the block data objects out of the NASTRAN library with `ar` and compile them with the main program. This was required so that the initialized data was preserved at the top level. In NASTRAN-95, the block data files were moved to the `BD` directory and compiled separately from the NASTRAN library. This solution negated having to pull the objects out of the NASTRAN library. The correct solution is to define the block data in modules as the code is migrated to Fortran 95.
+
 ## Machine Constants
 
 The machine constans are defined in `subroutine btstrp`. The constants are communicated using the following common blocks.
