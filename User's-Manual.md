@@ -81,3 +81,7 @@ implemented. Samples of the printer output and of structure plots and
 response plots can be obtained by executing these demonstration
 problems. The printer output for these problems is also available on
 microfiche.
+
+# Table of Contents
+
+[Structural Modeling](UsersManual/Structural-Modeling.md)
