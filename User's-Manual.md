@@ -1,3 +1,8 @@
+
+# Table of Contents
+
+[[Structural Modeling|UsersManual/Structural-Modeling.md]]
+
 The User's Manual is one of four manuals that constitute the
 documentation for NASTRAN, the other three being the Theoretical
 Manual, the Programmer's Manual, and the Demonstration Problem
@@ -81,7 +86,3 @@ implemented. Samples of the printer output and of structure plots and
 response plots can be obtained by executing these demonstration
 problems. The printer output for these problems is also available on
 microfiche.
-
-# Table of Contents
-
-[Structural Modeling](UsersManual/Structural-Modeling.md)
