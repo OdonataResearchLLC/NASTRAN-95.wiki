@@ -70,7 +70,7 @@ cards and case control cards are given in Section 2. Additional
 information on the case control cards and use of parameters is given
 for each rigid format in Section 3.
 
-![Structural model](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/structural-model.png "Structural model")
+![Structural model](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/structural-model.png "Structural model")
 
 **Figure 1.1-1. Structural model**
 
@@ -149,13 +149,13 @@ GRIDB is a variation of the GRID card that is used to define a point
 on a fluid-structure interface (see Section 1.7).
 
 *(a) Rectangular*
-![Rectangular](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/rectangular-coordinate-system.png "Rectangular")
+![Rectangular](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/rectangular-coordinate-system.png "Rectangular")
 
 *(b) Cylindrical*
-![Cylindrical](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/cylindrical-coordinate-system.png "Cylindrical")
+![Cylindrical](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/cylindrical-coordinate-system.png "Cylindrical")
 
 *(c) Spherical*
-![Spherical](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/spherical-coordinate-system.png "Spherical")
+![Spherical](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/spherical-coordinate-system.png "Spherical")
 
 **Figure 1.2-1. Displacement coordinate systems**
 
@@ -309,30 +309,30 @@ matrices, the sequencing of these points is determined by direct
 reference to the positions of the added terms in the dynamic matrices.
 
 *(a) Consecutive numbering system for open loops.*
-![Open Loop](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/open-loop.png "Open Loop")
+![Open Loop](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/open-loop.png "Open Loop")
 
 *(b) Sequencing of grid points for a closed loop (method 1).*
-![Closed Loop Method 1](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/closed-loop-method-1.png "Closed Loop Method 1")
+![Closed Loop Method 1](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/closed-loop-method-1.png "Closed Loop Method 1")
 
 *(c) Sequencing of grid points for a closed loop (method 2).*
-![Closed Loop Method 2](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/closed-loop-method-2.png "Closed Loop Method 2")
+![Closed Loop Method 2](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/closed-loop-method-2.png "Closed Loop Method 2")
 
 **Figure 1.2-2. Grid point sequencing for one-dimensional systems**
 
 *(a) Grid-point sequencing for a rectangular surface (method 1).*
-![Rectangular Surface Method 1](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/rectangular-surface-method-1.png
+![Rectangular Surface Method 1](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/rectangular-surface-method-1.png
     "Rectangular Surface Method 1")
 
 *(b) Grid-point sequencing for a rectangular surface (method 2).*
-![Rectangular Surface Method 2](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/rectangular-surface-method-2.png
+![Rectangular Surface Method 2](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/rectangular-surface-method-2.png
     "Rectangular Surface Method 2")
 
 *(c) Grid-point sequencing for a radial pattern.*
-![Radial Pattern](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/radial-pattern.png "Radial Pattern")
+![Radial Pattern](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/radial-pattern.png "Radial Pattern")
 
 **Figure 1.2-3. Grid point sequencing for surfaces**
 
-![Substructure Sequence](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/substructure-sequence.png "Substructure Sequence")
+![Substructure Sequence](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/substructure-sequence.png "Substructure Sequence")
 
 **Figure 1.2-4. Grid point sequencing for substructures**
 
@@ -369,7 +369,7 @@ reference to the positions of the added terms in the dynamic matrices.
 
 **Figure 1.2-5. Matrix for substructure example**
 
-![Square Model](https://github.com/OdonataResearchLLC/NASTRAN-95/tree/documentation/users-manual/figures/square-model.png "Square Model")
+![Square Model](https://github.com/OdonataResearchLLC/NASTRAN-95/blob/documentation/users-manual/figures/square-model.png "Square Model")
 
 **Figure 1.2-6. Grid point sequencing for square model**
 
