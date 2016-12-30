@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-[[Structural Modeling|UsersManual/Structural-Modeling.md]]
+[[Structural Modeling|Structural-Modeling.md]]
 
 The User's Manual is one of four manuals that constitute the
 documentation for NASTRAN, the other three being the Theoretical
